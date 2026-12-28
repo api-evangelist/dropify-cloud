@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Dropify (dropify.cloud) tracks the official online stores of artists and brands across regions and sends alerts that users configure for new drops, restocks, sell-outs and price changes. Alerts go to the Dropify web app, its Discord and a Discord bot. For developers, Dropify offers a read-only REST API and a hosted MCP server (streamable HTTP) covering official-store products, stock and restocks. Both use an API key that comes with the All Access plan. Dropify is run by Benjamin Capital Ventures LLC, a Wyoming company. It was founded in November 2024 and opened to everyone in May 2025. It is not affiliated with dropify.shop or the jQuery Dropify upload plugin.
+Dropify (dropify.cloud) tracks the official online stores of artists and brands across regions and sends alerts that users configure for new drops, restocks, sell-outs and price changes. Alerts go to the Dropify web app and its Discord. Custom alerts can also go by DM, email, text or to your own server. For developers, Dropify offers a read-only REST API and a hosted MCP server (streamable HTTP) covering official-store products, stock and restocks. Both use an API key that comes with the All Access plan. Dropify is run by Benjamin Capital Ventures LLC, a Wyoming company. It was founded in November 2024 and opened to everyone in May 2025. It is not affiliated with dropify.shop or the jQuery Dropify upload plugin.
 
 **Areas:** Company · Merchandise · E-Commerce · Inventory · Restock Alerts · Product Data · MCP · Discord
 
@@ -75,7 +75,6 @@ Everything profiled for Dropify is published on APIs.io rather than in this repo
 ### APIs (10)
 
 - [Dropify MCP Server](https://apis.io/apis/dropify-cloud/dropify-mcp-server/) — Hosted MCP server (streamable HTTP) over the same official-store product, stock and restock data as the REST API, documented on dropify.cloud/developers and…
-- [Dropify Artists API](https://apis.io/apis/dropify-cloud/dropify-cloud-artists-api/) — The Artists API from Dropify, for artists.
 - [Dropify Changes API](https://apis.io/apis/dropify-cloud/dropify-cloud-changes-api/) — The Changes API from Dropify, for changes.
 - [Dropify Dropify API](https://apis.io/apis/dropify-cloud/dropify-cloud-dropify-api-api/) — The Dropify API API from Dropify, for dropify api.
 - [Dropify MCP API](https://apis.io/apis/dropify-cloud/dropify-cloud-mcp-api/) — The Mcp API from Dropify, for mcp.
@@ -84,6 +83,7 @@ Everything profiled for Dropify is published on APIs.io rather than in this repo
 - [Dropify Products API](https://apis.io/apis/dropify-cloud/dropify-cloud-products-api/) — The Products API from Dropify, for products.
 - [Dropify Search API](https://apis.io/apis/dropify-cloud/dropify-cloud-search-api/) — The Search API from Dropify, for search.
 - [Dropify Stores API](https://apis.io/apis/dropify-cloud/dropify-cloud-stores-api/) — The Stores API from Dropify, for stores.
+- [Dropify Artists API](https://apis.io/apis/dropify-cloud/dropify-cloud-artists-api/) — The Artists API from Dropify, for artists.
 
 ### Published properties
 
@@ -158,18 +158,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 60.3** — strong · rubric 0.30.0 · scored 2026-12-24
+**Kin Score 59.7** — strong · rubric 0.43.0 · scored 2026-12-28
 
 | Facet | Score |
 |---|---|
-| Discoverability | 73.3 |
+| Discoverability | 76.7 |
 | Contract quality | 62.4 |
 | Contract governance | 79.1 |
 | Operational transparency | 51.9 |
-| Developer ergonomics | 51.7 |
+| Developer ergonomics | 50.5 |
 | Access clarity | 51.5 |
 
-**Agent readiness 39.2** — agent-ready (gated down from agent-native)
+**Agent readiness 37.4** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -183,7 +183,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | OpenAPI Examples | — |
 | Rate Limit Signal | documented (partial credit) |
 | Event Surface Described | — |
-| Agent Skills | unknown |
+| Agent Skills | documented (partial credit) |
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
@@ -199,8 +199,16 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Dns Aid Index | na |
 | Markdown Negotiation | na |
 | Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
 
-**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 18.7** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/dropify-cloud/](https://apis.io/providers/dropify-cloud/).
 
