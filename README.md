@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Dropify (dropify.cloud) tracks the official online stores of artists and brands across regions and sends alerts that users configure for new drops, restocks, sell-outs and price changes. Alerts go to the Dropify web app and its Discord. Custom alerts can also go by DM, email, text or to your own server. For developers, Dropify offers a read-only REST API and a hosted MCP server (streamable HTTP) covering official-store products, stock and restocks. Both use an API key that comes with the All Access plan. Dropify is run by Benjamin Capital Ventures LLC, a Wyoming company. It was founded in November 2024 and opened to everyone in May 2025. It is not affiliated with dropify.shop or the jQuery Dropify upload plugin.
+Dropify (dropify.cloud) tracks the official online stores of artists and brands across regions, covering over 2,100 stores and sends alerts that users configure for new drops, restocks, sell-outs and price changes. Alerts go to the Dropify web app and its Discord. Custom alerts can also go by DM, email, Discord DM, phone notification or to your own server. For developers, Dropify offers a read-only REST API and a hosted MCP server (streamable HTTP) covering official-store products, stock and restocks. Both use an API key that comes with the All Access plan. Dropify is run by Benjamin Capital Ventures LLC, a Wyoming company. It was founded in November 2024 and opened to everyone in May 2025. It is not affiliated with dropify.shop or the jQuery Dropify upload plugin.
 
 **Areas:** Company · Merchandise · E-Commerce · Inventory · Restock Alerts · Product Data · MCP · Discord
 
@@ -88,6 +88,12 @@ Everything profiled for Dropify is published on APIs.io rather than in this repo
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### MCP servers (1)
+
+Model Context Protocol servers that expose the API to agents.
+
+- [Dropify MCP Server](https://apis.io/servers/dropify-cloud/dropify-mcp-server/)
 
 #### Agentic access (1)
 
@@ -158,23 +164,23 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 59.7** — strong · rubric 0.43.0 · scored 2026-12-28
+**Kin Score 53.5** — developing · rubric 0.43.0 · scored 2026-12-26
 
 | Facet | Score |
 |---|---|
 | Discoverability | 76.7 |
-| Contract quality | 62.4 |
-| Contract governance | 79.1 |
-| Operational transparency | 51.9 |
-| Developer ergonomics | 50.5 |
-| Access clarity | 51.5 |
+| Contract quality | 65.8 |
+| Contract governance | 22.0 |
+| Operational transparency | 54.8 |
+| Developer ergonomics | 45.9 |
+| Access clarity | 53.2 |
 
-**Agent readiness 37.4** — agent-ready
+**Agent readiness 32.5** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | unknown |
+| Agentic Access | derived (partial credit) |
 | Reversibility Documented | — |
 | MCP Server | documented (partial credit) |
 | Auth Clarity | bearer (partial credit) |
