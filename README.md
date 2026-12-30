@@ -164,7 +164,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 53.5** — developing · rubric 0.43.0 · scored 2026-12-26
+**Kin Score 53.5** — developing · rubric 0.44.1 · scored 2026-12-29
 
 | Facet | Score |
 |---|---|
